@@ -1,0 +1,19 @@
+<div class="body">
+  <mat-card class="example-card" appearance="outlined">
+    <mat-card-header>
+      <div mat-card-avatar class="example-header-image"></div>
+      <mat-card-title>{{this.characterDetail.name}}</mat-card-title>
+      <mat-card-subtitle>{{this.characterDetail.ki}}</mat-card-subtitle>
+    </mat-card-header>
+    <img mat-card-image src="{{this.characterDetail.image}}" alt="Photo of a Shiba Inu">
+    <mat-card-content>
+      <p>
+        {{this.characterDetail.description}}
+      </p>
+    </mat-card-content>
+    <mat-card-actions>
+      <button mat-button>LIKE</button>
+      <button mat-button>SHARE</button>
+    </mat-card-actions>
+  </mat-card>
+</div>

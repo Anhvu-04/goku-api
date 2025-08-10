@@ -1,0 +1,16 @@
+.example-card {
+  max-width: 400px;
+}
+
+.example-header-image {
+  background-image: url('https://material.angular.dev/assets/img/examples/shiba1.jpg');
+  background-size: cover;
+}
+.body{
+  display: flex;
+  justify-content: center;
+}
+  img{
+    max-height: 300px;
+    object-fit: contain;
+  }
